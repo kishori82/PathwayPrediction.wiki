@@ -6,21 +6,21 @@ _**Answer**_: Well accepted definition describes a metabolic pathway as a series
 
 2. What is the site containing metabolic information?
 
-**_Answer_**: Metacyc
+**_Answer_**: MetaCyc
 
 3. Who are the curators of MetaCyc database?
 
 4. what is a pathway based framework?
 
-5. How is metacyc used as a template for pathway prediction software?
+5. How is MetaCyc used as a template for pathway prediction software?
 
 6. How much quantity and variety of sequenced genome available in biocyc.org ?
 
-7. What are the utilities of pathways to users of metacyc and what are the utilities of the pathways to pathway prediction software?
+7. What are the utilities of pathways to users of MetaCyc and what are the utilities of the pathways to pathway prediction software?
 
 8. How do we classify pathways within a broader pathway ontology and what is meant by "broader pathway ontology"? What are the challenges to classify pathways?
 
-9. What are the rules that have been developed by metacyc curators as they make decisions regarding the representation and classification of metabolic pathway information in metacyc?
+9. What are the rules that have been developed by MetaCyc curators as they make decisions regarding the representation and classification of metabolic pathway information in MetaCyc?
 
 10. What are the consequences of these decisions in regard to pathway prediction in new species?
 
@@ -28,7 +28,7 @@ _**Answer**_: Well accepted definition describes a metabolic pathway as a series
 
 12. what are sequenced and annotated genomes?
 
-13. What are being described in this review paper about some of the challenges that we face while curating and categorising metabolic pathways in the metacyc database and challenges while predicting the presence of these pathways in the various organisms that make up the biocyc collection of pathway/genome database.
+13. What are being described in this review paper about some of the challenges that we face while curating and categorising metabolic pathways in the MetaCyc database and challenges while predicting the presence of these pathways in the various organisms that make up the biocyc collection of pathway/genome database.
 
 14. what are the guidelines and solutions they have developed to deal with these challenges?
 
@@ -77,7 +77,7 @@ pathway boundaries?
 
 33. as which source is salicylate used by multiple organisms? ans: carbon, energy
 
-34. how are pathway variants treated in metacyc?
+34. how are pathway variants treated in MetaCyc?
 
 35. what is a metabolic field?
 
@@ -85,7 +85,7 @@ pathway boundaries?
 
 37. what is the concept of conspecific pathways and chimeric pathways?
 
-39. why curators of the metacyc pathway database need to continually grapple with the definitions
+39. why curators of the MetaCyc pathway database need to continually grapple with the definitions
 and classifications of metabolic pathway?
 
 40. is it possible that multiple organisms contribute to the production of a single product like sugar?
@@ -101,7 +101,7 @@ and classifications of metabolic pathway?
 45. why engineered **pathways too are **excluded from the pathway prediction process as well?
 
 46. why is it so that a major focus of the biocyc project is to provide high-quality predictions
-of what subset of well-curated pathways in metacyc are likely to exist in a target species chosen
+of what subset of well-curated pathways in MetaCyc are likely to exist in a target species chosen
 from any kingdom of life, based primarily on its complete genomic sequence, using pathologic tool?
 
 47. how to detect presence of the enzymes of the pathway in an organism?
@@ -122,7 +122,7 @@ to possess them."
 
 53. why is it so that many pathways require unique enzymes that do not participate in other pathways?
 
-54. reactions catalyzed by these enzymes called as 'key reactions' in metacyc.
+54. reactions catalyzed by these enzymes called as 'key reactions' in MetaCyc.
 
 55. why most of the pathway name ends with the word 'cycle'?
 
