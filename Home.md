@@ -1,8 +1,16 @@
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
 ## Questions related to pathways and their predictions
 
-1. What is a metabolic pathway?
+[red] 1. What is a metabolic pathway?
 
-_**Answer**_: Well accepted definition describes a metabolic pathway as a series of enzyme-catalyzed chemical reactions occurring within an organism, in which a principal chemical is modified.
+_**Answer**_: Well accepted definition describes a metabolic pathway as a series of enzyme-catalyzed chemical reactions occurring within an organism, in which a principal chemical is modified. 
+```diff
++ metabolic pathways is more like an idea.
+- this will be highlighted in red
+```
 
 2. What is the site containing metabolic information?
 
