@@ -2,7 +2,7 @@
 
 1. What is a metabolic pathway?
 
-_**Answer**_: Well accepted definition describes a metabolic pathway as a series of enzyme-catalysed chemical reactions occurring within an organism, in which a principal chemical is modified.
+_**Answer**_: Well accepted definition describes a metabolic pathway as a series of enzyme-catalyzed chemical reactions occurring within an organism, in which a principal chemical is modified.
 
 2. What is the site containing metabolic information?
 
@@ -128,7 +128,7 @@ to possess them."
 
 56. what is a pathogen and what is its role?
 
-57. pathologic program uses a complex algorithm that employs more than 16 different heuristic
+57. PathoLogic program uses a complex algorithm that employs more than 16 different heuristic
 rules to override negative taxonomic range data. what are those rules?
 
 58. even if an organism contains all the genes necessary for a pathway, differential regulation
@@ -140,7 +140,7 @@ a. biosynthesis
 b. degradation/utilization/assimilation
 c. generation of precursor metabolites and energy
 d. detoxification
-e. activation/inactivation/interconversion
+e. activation/inactivation/inter-conversion
 f. metabolic clusters
 
 60. what is cellular overview tool?
