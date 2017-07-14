@@ -183,3 +183,7 @@ f. metabolic clusters
 68. List all the tools that the s/w offers for the pathway analysis?
 
 69. Hands on: Pathway analysis in desktop.
+
+70. with how much probability, does enzymes from genes ensure a metabolic reaction involving itself? what if, the metabolites are absent in the cell and only enzymes present?
+
+71. What are the two phases of the PathoLogic algorithm? what each phase do?
