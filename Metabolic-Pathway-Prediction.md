@@ -15,6 +15,8 @@ _**Answer**_: Well accepted definition describes a metabolic pathway as a series
 
 5. How is MetaCyc used as a template for pathway prediction software?
 
+_**Answer**_ The annotations from the samples are used to predict the reactions (reactome) in MetaCyc that are _potentially_ present in the sample. Assuming the presence of these reactions the base pathways are predicted using the algorithm PathoLogic, which is a part of the PathwayTools.
+
 6. How much quantity and variety of sequenced genome available in biocyc.org ?
 
 7. What are the utilities of pathways to users of MetaCyc and what are the utilities of the pathways to pathway prediction software?
@@ -28,6 +30,8 @@ _**Answer**_: Well accepted definition describes a metabolic pathway as a series
 11. What are metabolic enzymes and how it relates to pathways in a living organism?
 
 12. what are sequenced and annotated genomes?
+
+_**Answers**_  The genomes that are sequenced in a sequencing machine can be identified or annotated for functional and taxonomic information. Usually, this is done by predicting ORF and then BLASTing them against protein reference databases such as KEGG, COG SEED, SwissProt, SwissRef, etc.
 
 13. What are being described in this review paper about some of the challenges that we face while curating and categorising metabolic pathways in the MetaCyc database and challenges while predicting the presence of these pathways in the various organisms that make up the biocyc collection of pathway/genome database.
 
