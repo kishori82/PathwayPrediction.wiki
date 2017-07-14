@@ -11,7 +11,7 @@ _**Answer**_: Well accepted definition describes a metabolic pathway as a series
 
 3. Who are the curators of MetaCyc database?
 
-_**Anawer**_  The biochemists and bioinformaticians at the Bioinformatics Research Group at SRI International. The group is led by Dr. Peter Karp.  https://www.sri.com/about/people/peter-karp
+_**Answer**_  The biochemists and bioinformaticians at the Bioinformatics Research Group at SRI International. The group is led by Dr. Peter Karp.  https://www.sri.com/about/people/peter-karp
 
 4. what is a pathway based framework?
 
