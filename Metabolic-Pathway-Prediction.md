@@ -184,6 +184,6 @@ f. metabolic clusters
 
 69. Hands on: Pathway analysis in desktop.
 
-70. with how much probability, does enzymes from genes ensure a metabolic reaction involving itself? what if, the metabolites are absent in the cell and only enzymes present?
+70. with how much probability, does enzyme from genes ensure a metabolic reaction involving itself? what if, the metabolites are absent in the cell and only enzymes present?
 
 71. What are the two phases of the PathoLogic algorithm? what each phase do?
