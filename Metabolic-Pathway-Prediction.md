@@ -125,6 +125,9 @@ in the organism. why not 100% ? is arbitrary threshold a good idea?
 
 49. what is called aerobic organism?
 
+_**Answer**_ An organism needs oxygen to survive.
+
+
 50. what is the taxonomic range?
 
 _**Answer**_ The range of taxonomy of organisms considered in the context of the study. For more information about taxonomy please see the NCBI Taxonomy Project https://www.ncbi.nlm.nih.gov/books/NBK21100/
