@@ -194,4 +194,4 @@ _**Answer:**_ The two fields in MetaCyc that increases the predictive accuracy o
 i) expected taxonomic range of each pathway
 ii) List of key reactions of pathways
 
-73. 
+73. "Pathways are recognized based on the enzymes present in the genome." is there any alternative way to recognize pathways in a organism? if yes, what is it?
