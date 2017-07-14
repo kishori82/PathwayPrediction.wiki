@@ -92,7 +92,7 @@ pathway boundaries?
 
 36. what is a gram negative bacteria?
 
-_**Answer**_  Bacteria are traditionally divided into the two groups: gram-positive and gram-negative, based on their Gram stain retention. These groups are often thought of as lineages, with gram-negative bacteria more closely related to one another than to gram-positive bacteria. While this is often true, the classification system breaks down in some cases. A given bacteria's Gram stain result, bacterial membrane organization, and lineage groupings do not always match up. As such, the Gram stain cannot be reliably used to assess familial relationships of bacteria. That said, Gram staining does often give reliable information about the composition of the cell membrane, distinguishing between the presence or absence of an outer lipid membrane.
+_**Answer**_  Bacteria are traditionally divided into the two groups: gram-positive and gram-negative, based on their Gram stain retention. These groups are often thought of as lineages, with gram-negative bacteria more closely related to one another than to gram-positive bacteria. While this is often true, the classification system breaks down in some cases. A given bacteria's Gram stain result, bacterial membrane organization, and lineage groupings do not always match up. As such, the Gram stain cannot be reliably used to assess familial relationships of bacteria. That said, Gram staining does often give reliable information about the composition of the cell membrane, distinguishing between the presence or absence of an outer lipid membrane. To learn more read https://en.wikipedia.org/wiki/Gram-negative_bacteria
 
 
 37. what is the concept of conspecific pathways and chimeric pathways?
