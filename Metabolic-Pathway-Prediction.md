@@ -101,6 +101,8 @@ _**Answer**_  Bacteria are traditionally divided into the two groups: gram-posit
 
 37. what is the concept of conspecific pathways and chimeric pathways?
 
+_**Answer**_ Conspecific pathways which seem to appear only in specific taxonomic group, whereas chimeric pathways needs reactions that are known to occur on at least two different taxonomic groups/range.
+
 39. why curators of the MetaCyc pathway database need to continually grapple with the definitions
 and classifications of metabolic pathway?
 
