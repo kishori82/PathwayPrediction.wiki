@@ -187,3 +187,11 @@ f. metabolic clusters
 70. with how much probability, does enzyme from genes ensure a metabolic reaction involving itself? what if, the metabolites are absent in the cell and only enzymes present?
 
 71. What are the two phases of the PathoLogic algorithm? what each phase do?
+
+72. what are the two fields that MetaCyc contains, which significantly increases the predictive accuracy of the PathoLogic?
+
+_**Answer:**_ The two fields in MetaCyc that increases the predictive accuracy of the PathoLogic are:
+i) expected taxonomic range of each pathway
+ii) List of key reactions of pathways
+
+73. 
