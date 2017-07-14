@@ -11,13 +11,17 @@ _**Answer**_: Well accepted definition describes a metabolic pathway as a series
 
 3. Who are the curators of MetaCyc database?
 
+_**Anawer**_  The biochemists and bioinformaticians at the Bioinformatics Research Group at SRI International. The group is led by Dr. Peter Karp.  https://www.sri.com/about/people/peter-karp
+
 4. what is a pathway based framework?
 
 5. How is MetaCyc used as a template for pathway prediction software?
 
-_**Answer**_ The annotations from the samples are used to predict the reactions (reactome) in MetaCyc that are _potentially_ present in the sample. Assuming the presence of these reactions the base pathways are predicted using the algorithm PathoLogic, which is a part of the PathwayTools.
+_**Answer**_ The annotations from the samples are used to predict the reactions (reactome) in MetaCyc that are _potentially_ present in the sample. Assuming the presence of these reactions the base pathways are predicted using the algorithm PathoLogic, which is a part of the PathwayTools.  The predicted pathways for sample is stored in a format called Pathways Genome DataBase (PGDB), which can be navigated using the Pathways Tools software.
 
 6. How much quantity and variety of sequenced genome available in biocyc.org ?
+
+_**Answer**_  PGDBs for more than a few thousand types of micro-organisms are available.
 
 7. What are the utilities of pathways to users of MetaCyc and what are the utilities of the pathways to pathway prediction software?
 
