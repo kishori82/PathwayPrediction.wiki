@@ -1,16 +1,9 @@
-```diff
-+ this will be highlighted in green
-- this will be highlighted in red
-```
+
 ## Questions related to pathways and their predictions
-
-[red] 1. What is a metabolic pathway?
-
-_**Answer**_: Well accepted definition describes a metabolic pathway as a series of enzyme-catalyzed chemical reactions occurring within an organism, in which a principal chemical is modified. 
 ```diff
-+ metabolic pathways is more like an idea.
-- this will be highlighted in red
+- 1. What is a metabolic pathway?
 ```
+_**Answer**_: Well accepted definition describes a metabolic pathway as a series of enzyme-catalyzed chemical reactions occurring within an organism, in which a principal chemical is modified. 
 
 2. What is the site containing metabolic information?
 
@@ -42,7 +35,7 @@ _**Answer**_: Well accepted definition describes a metabolic pathway as a series
 
 15. what are some well definded key pathways of central metabolism, such as glycolysis and citric acid cycle?
 
-16. What is meant by "...reveals that uniformity in pathway description is limited becasuse the metabolic network inside a living cell is very complex." ?
+16. What is meant by "...reveals that uniformity in pathway description is limited because the metabolic network inside a living cell is very complex." ?
 
 17. what is the difference between biosynthetic pathways and degradative pathways?
 
@@ -66,9 +59,13 @@ encoding the data.
 
 24. what is the concept of super-pathways to enable users to see the full pathway in one diagram?
 
-25. what are non-super pathways aka.? Answer: base pathways.
+25. what are non-super pathways aka.? 
 
-26. can we define as many super-pathways as we find useful? ans: yes.
+_**Answer**_: base pathways.
+
+26. can we define as many super-pathways as we find useful? 
+
+_**Answer**_: yes.
 
 27. what is the importance of full pathways when working with base pathways?
 
@@ -89,7 +86,10 @@ pathway boundaries?
 
 35. what is a metabolic field?
 
-36. what is gram negative bacteria?
+36. what is a gram negative bacteria?
+
+_**Answer**_  Bacteria are traditionally divided into the two groups: gram-positive and gram-negative, based on their Gram stain retention. These groups are often thought of as lineages, with gram-negative bacteria more closely related to one another than to gram-positive bacteria. While this is often true, the classification system breaks down in some cases. A given bacteria's Gram stain result, bacterial membrane organization, and lineage groupings do not always match up. As such, the Gram stain cannot be reliably used to assess familial relationships of bacteria. That said, Gram staining does often give reliable information about the composition of the cell membrane, distinguishing between the presence or absence of an outer lipid membrane.
+
 
 37. what is the concept of conspecific pathways and chimeric pathways?
 
@@ -122,6 +122,8 @@ in the organism. why not 100% ? is arbitrary threshold a good idea?
 49. what is called aerobic organism?
 
 50. what is the taxonomic range?
+
+_**Answer**_ The range of taxonomy of organisms considered in the context of the study. For more information about taxonomy please see the NCBI Taxonomy Project https://www.ncbi.nlm.nih.gov/books/NBK21100/
 
 51. what is meant by "For many of the pathways, it is possible to define which taxa are likely
 to possess them."
