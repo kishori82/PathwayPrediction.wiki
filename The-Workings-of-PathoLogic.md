@@ -36,4 +36,26 @@ _**Answer:**_ PathoLogic
 
 14. Explain this example: imagine that organism A contain a linear pathway P1, consisting of six consecutive reactions, R1-R6. imagine, however that organism B contains a smaller portion of P1 consisting of reactions, R4-R6, which we call P2. If P1 were present in MetaCyc and we were performing a pathway prediction in organism B and B contained enzymes for reactions R4-R6, we would predict P1 as present in B. However, this inference would be incorrect because B in fact contains the shorter pathway P2. when MetaCyc curators encounter this situation, they define pathway P2 in MetaCyc and a new pathway P3 consisting of reactions R1-R3. Pathway P1 will be redefined as a superpathway containing P2 and P3. In this way, PathoLogic can properly recognise whichever of P1,P2 or P3 is present in a given genome.
 
-15. 
+15. Describe how PathoLogic uses taxonomic range information?
+
+16. what is the quantity of enzyme names present in MetaCyc?
+
+_**Answer:**_ 24,000 total enzyme names.
+
+17. Explain, "Pathway prediction is divided into two phases: prediction of the reactome(reaction complement) of the organism and prediction of pathway complement of the organism from its predicted reactome."
+
+18. what is the input to PathoLogic?
+
+_**Answer:**_ The input to PathoLogic is an annotated genome. The genome is provided as a set of files.
+
+19. why all inferred reactions and their substrate are copied from MetaCyc to the organism specific PGDB?
+
+20. why sequence information is not used by PathoLogic in reactome inference?
+
+21. Discuss the rules of pathway inference in PGDB.
+
+
+
+
+
+
