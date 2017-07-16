@@ -184,16 +184,8 @@ f. metabolic clusters
 
 68. List all the tools that the s/w offers for the pathway analysis?
 
-69. Hands on: Pathway analysis in desktop.
+69. Hands on: Pathway analysis in Linux desktop.
 
 70. with how much probability, does enzyme from genes ensure a metabolic reaction involving itself? what if, the metabolites are absent in the cell and only enzymes present?
 
-71. What are the two phases of the PathoLogic algorithm? what each phase do?
-
-72. what are the two fields that MetaCyc contains, which significantly increases the predictive accuracy of the PathoLogic?
-
-_**Answer:**_ The two fields in MetaCyc that increases the predictive accuracy of the PathoLogic are:
-i) expected taxonomic range of each pathway
-ii) List of key reactions of pathways
-
-73. "Pathways are recognized based on the enzymes present in the genome." is there any alternative way to recognize pathways in a organism? if yes, what is it?
+71. "Pathways are recognised based on the enzymes present in the genome." is there any alternative way to recognise pathways in a organism? if yes, what is it?
