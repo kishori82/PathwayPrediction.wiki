@@ -42,7 +42,7 @@ _**Answer:**_ PathoLogic
 
 _**Answer:**_ 24,000 total enzyme names.
 
-17. Explain, "Pathway prediction is divided into two phases: prediction of the reactome(reaction complement) of the organism and prediction of pathway complement of the organism from its predicted reactome."
+17. Explain, "Pathway prediction is divided into two phases: prediction of the reactome (reaction complement) of the organism and prediction of pathway complement of the organism from its predicted reactome."
 
 18. what is the input to PathoLogic?
 
