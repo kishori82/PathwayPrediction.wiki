@@ -49,8 +49,12 @@ The de novo synthesis of ribonucleotides is very expensive, and organisms have a
 
 **10	PWY-7221	92		guanosine ribonucleotides de novo biosynthesis**
 
+role for guanine ribonucleotides in the regulation of myeloid cell maturation.  induced maturation of the human myeloid leukemia cell line, HL-60, is associated with a selective down-regulation of guanine ribonucleotide synthesis and depletion of intracellular guanosine triphosphate (GTP) and guanosine diphosphate (GDP) pools. 
+
 
 **11	GLYSYN-PWY	92	 GLYSYN-PWY**
+
+pathway for glycine biosynthesis is also the major source of one-carbon units in the form of 5,10-methylene tetrahydrofolate.
 
 
 **12	PWY-5686	91		UMP biosynthesis**
@@ -61,8 +65,14 @@ The de novo synthesis of ribonucleotides is very expensive, and organisms have a
 
 **14	PWY0-1479	90		tRNA processing**
 
+A transfer RNA (abbreviated tRNA and formerly referred to as sRNA, for soluble RNA[1]) is an adaptor molecule composed of RNA, typically 76 to 90 nucleotides in length,[2] that serves as the physical link between the mRNA and the amino acid sequence of proteins. It does this by carrying an amino acid to the protein synthetic machinery of a cell (ribosome) as directed by a three-nucleotide sequence (codon) in a messenger RNA (mRNA). As such, tRNAs are a necessary component of translation, the biological synthesis of new proteins in accordance with the genetic code.
+
 
 **15	PWY-6387	90		UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)**
+
+Synthesis of peptidoglycan in E. coli K-12 is a complex process which occurs across two cell compartments.
+The enzymes of this pathway are essential for growth and are thus attractive targets for antibacterial drug development 
+
 
 
 **16	PWY-6163	90		chorismate biosynthesis from 3-dehydroquinate**
